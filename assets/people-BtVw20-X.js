@@ -1,0 +1,1 @@
+export{i as loadPeople}from"./people-eHtw-X9K.js";

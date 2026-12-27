@@ -1,0 +1,1 @@
+var e=`https://mkxkfxruykvzopzgmtkr.supabase.co`,t=`sb_publishable_x77THXsYx3b8h8DuQWQVDg_moFV5Pu3`;async function n(){let n=await fetch(`${e}/rest/v1/rpc/get_rules`,{method:`POST`,headers:{apikey:t,"Content-Type":`application/json`},body:`{}`,signal:AbortSignal.timeout(6e3)});if(!n.ok)throw Error(`rules ${n.status}`);return n.json()}export{e as n,n as r,t};
