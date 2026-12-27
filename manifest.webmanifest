@@ -1,0 +1,16 @@
+{
+  "name": "Lanternlings",
+  "short_name": "Lanternlings",
+  "description": "Catch, raise and befriend Lanternlings in a 3D valley",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "background_color": "#141a3c",
+  "theme_color": "#141a3c",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
