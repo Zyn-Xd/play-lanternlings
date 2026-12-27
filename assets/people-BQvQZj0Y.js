@@ -1,0 +1,1 @@
+export{i as loadPeople}from"./people-DPp_WoF9.js";
