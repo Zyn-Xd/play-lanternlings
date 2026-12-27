@@ -1,1 +1,0 @@
-export{i as loadPeople}from"./people-ByTrWhWy.js";
